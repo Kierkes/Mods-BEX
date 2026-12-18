@@ -8,7 +8,7 @@ The following mods have been updated or packaged to work with the latest version
 * [**BT Show Xp:**](https://github.com/Kierkes/Mods-BEX/blob/main/BtShowXp.zip?raw=true) Displays the pilot's XP and the minimum mission difficulty required to earn full XP.
 * [**Comstar Hates You:**](https://github.com/Kierkes/Mods-BEX/blob/main/BTX_ComstarHatesYou.zip?raw=true) Forces ComStar missions to appear on every system with a ComStar presence (100% chance).
   * [Alternate Version:](https://github.com/Kierkes/Mods-BEX/blob/main/BTX_ComstarHatesYou_LessHateMoreDragoons.zip?raw=true) Increases the chance of ComStar and Wolf's Dragoons missions appearing (4x chance).
-* [**Environmental Design Masks:**](https://github.com/Kierkes/Mods-BEX/blob/main/EnviromentalDesignMasks.zip?raw=true) Adds custom biome and weather effects to missions.
+* [**Environmental Design Masks:**](https://github.com/Kierkes/Mods-BEX/blob/main/EnviromentalDesignMasks.zip?raw=true) Improves weather visuals and adds more biome-based weather effects.
 * [**Opportunity Missions**](https://github.com/Kierkes/OpportunityMissions/releases/download/1.9.1-686R/OpportunityMissions.zip): Adds opportunity missions with rare LosTech rewards.
 * [**Survivable Arms**](https://github.com/Kierkes/Survivable-Arms/releases/download/v1.0.2/SurvivableArms.zip): Prevents the loss of arm weapons when a side torso is destroyed.
 
