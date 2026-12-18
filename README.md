@@ -19,6 +19,7 @@ Two other mods are no longer required with the [Unofficial Community Update (UCU
 ## Update Notes
 None of the mods listed above were modified from the official releases unless noted below.
 
-* **Crystal Clear:** Added Mod Options support detailing what each setting does. The original mod has been integrated into UCU.
+* **Crystal Clear:** Added Mod Options support detailing what each setting does.
 * **Opportunity Missions:** Fixed an overlap issue that counted flashpoints as opportunity missions.
+  * Added many new possible encounters, including variants added by BEX:T *(thanks to [Hounfor](https://github.com/Hounfor))*.
 * **Survivable Arms:** Updated for HarmonyX so it natively works with BEX:T and other modpacks.
